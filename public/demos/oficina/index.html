@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://images.unsplash.com data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Calibre Centro Automotivo | Você vê a peça antes da troca</title>
+<meta name="description" content="Revisão, freio, suspensão e injeção eletrônica com foto de cada peça no seu WhatsApp antes de qualquer serviço.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Big+Shoulders+Display:wght@600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Calibre Centro Automotivo, início">
+    <svg class="marca-icone" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="3"/><path d="M16 16 L24 9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="16" r="2.5" fill="currentColor"/></svg>
+    <span>Calibre</span>
+  </a>
+  <nav class="topo-links" aria-label="Seções">
+    <a href="#como">Como funciona</a>
+    <a href="#painel">Luz no painel</a>
+    <a href="#servicos">Serviços e preços</a>
+    <a href="#endereco">Endereço</a>
+  </nav>
+  <a class="botao botao-pequeno" data-whats="Oi! Quero agendar uma revisão na Calibre." href="#">Agendar no WhatsApp</a>
+</header>
+
+<main id="inicio">
+
+  <section class="hero" aria-labelledby="hero-titulo">
+    <div class="hero-palco" aria-hidden="true">
+      <div class="hero-foto">
+        <img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=1920&q=70&auto=format" alt="" width="1920" height="1080" fetchpriority="high">
+        <div class="lanterna"></div>
+        <div class="pino p-oleo atencao"><span class="pino-ponto"></span><span class="pino-rotulo">Óleo: trocar em 1.200 km</span></div>
+        <div class="pino p-filtro ok"><span class="pino-ponto"></span><span class="pino-rotulo">Filtro de ar: ok</span></div>
+        <div class="pino p-agua atencao"><span class="pino-ponto"></span><span class="pino-rotulo">Água do radiador: baixa</span></div>
+        <div class="pino p-bateria ok"><span class="pino-ponto"></span><span class="pino-rotulo">Bateria: 12,6 V, ok</span></div>
+      </div>
+    </div>
+    <div class="hero-sombra" aria-hidden="true"></div>
+
+    <div class="hero-texto">
+      <h1 id="hero-titulo">Você vê a peça antes da gente trocar.</h1>
+      <p class="hero-lead">Revisão, freio, suspensão e injeção eletrônica. Cada item que o mecânico confere chega no seu WhatsApp com foto, e só entra no orçamento o que você aprovar.</p>
+      <div class="hero-acoes">
+        <a class="botao" data-whats="Oi! Quero agendar uma revisão na Calibre." href="#">Chamar no WhatsApp</a>
+        <a class="link-claro" href="#painel">Acendeu uma luz no painel?</a>
+      </div>
+    </div>
+
+    <aside class="os-card" aria-label="Exemplo de ordem de serviço enviada ao cliente">
+      <p class="os-titulo">Ordem de serviço 2187</p>
+      <p class="os-linha"><strong>4 itens conferidos</strong>, 2 pedem atenção</p>
+      <p class="os-envio"><span class="os-check" aria-hidden="true"></span>Enviada pro seu WhatsApp às 14:32</p>
+    </aside>
+  </section>
+
+  <section class="numeros" aria-label="A oficina em números">
+    <dl class="hodometros">
+      <div class="hodo"><dt>anos no mesmo endereço</dt><dd data-odo="14">14</dd></div>
+      <div class="hodo"><dt>carros atendidos desde 2012</dt><dd data-odo="9.420">9.420</dd></div>
+      <div class="hodo"><dt>nota no Google, 612 avaliações</dt><dd data-odo="4,8">4,8</dd></div>
+      <div class="hodo"><dt>peças trocadas sem o cliente aprovar</dt><dd data-odo="0">0</dd></div>
+    </dl>
+  </section>
+
+  <section class="como" id="como" aria-labelledby="como-titulo">
+    <figure class="como-foto">
+      <img src="https://images.unsplash.com/photo-1504222490345-c075b6008014?w=1200&q=70&auto=format" alt="Mecânico sorrindo ao lado de um carro amarelo com o capô aberto" width="1200" height="800" loading="lazy">
+    </figure>
+    <div class="como-texto">
+      <h2 id="como-titulo">Do portão ao porta-malas, em quatro passos.</h2>
+      <ol class="passos">
+        <li>
+          <h3>Você traz, ou a gente busca</h3>
+          <p>Agende pelo WhatsApp. Num raio de 5 km, buscamos o carro na sua casa ou no trabalho sem cobrar a mais.</p>
+        </li>
+        <li>
+          <h3>Diagnóstico com foto e vídeo</h3>
+          <p>O mecânico passa o scanner e confere item por item. Você recebe foto do que está bom e do que precisa de troca.</p>
+        </li>
+        <li>
+          <h3>Você aprova peça por peça</h3>
+          <p>O orçamento chega separado. Quer fazer o freio agora e deixar a suspensão pro mês que vem? Sem problema.</p>
+        </li>
+        <li>
+          <h3>A peça velha volta com você</h3>
+          <p>Toda peça trocada vai no porta-malas, pra você conferir. O serviço tem 6 meses de garantia.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="painel-secao" id="painel" aria-labelledby="painel-titulo">
+    <div class="painel-intro">
+      <h2 id="painel-titulo">Acendeu uma luz no painel?</h2>
+      <p>Toque na luz que apareceu no seu carro e veja se dá pra rodar até a oficina.</p>
+    </div>
+
+    <div class="painel">
+      <div class="painel-luzes" role="group" aria-label="Luzes do painel">
+        <button class="luz" type="button" data-luz="motor" aria-pressed="false" aria-label="Luz da injeção ou do motor">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 20h4v-4h8v-4h10v4h4l4 4h4v-4h2v16h-2v-4h-4l-6 6H16l-4-4H8z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="luz" type="button" data-luz="oleo" aria-pressed="false" aria-label="Luz da pressão do óleo">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 22l6-2 4 4h18l10-6-10 14H16l-4-6H6z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="M22 20v-4M18 16h8" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M42 26c0 3 2 4 2 6a2 2 0 0 1-4 0c0-2 2-3 2-6z" fill="currentColor"/></svg>
+        </button>
+        <button class="luz" type="button" data-luz="bateria" aria-pressed="false" aria-label="Luz da bateria">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="15" width="34" height="22" rx="2" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M13 15v-4h6v4M29 15v-4h6v4M13 26h6M16 23v6M29 26h6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        </button>
+        <button class="luz" type="button" data-luz="temperatura" aria-pressed="false" aria-label="Luz da temperatura do motor">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6v20M24 12h7M24 18h5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="24" cy="30" r="4" fill="currentColor"/><path d="M6 40c3-3 6 3 9 0s6 3 9 0 6 3 9 0 6 3 9 0" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+        </button>
+        <button class="luz" type="button" data-luz="freio" aria-pressed="false" aria-label="Luz do freio">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="11" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M10 12a18 18 0 0 0 0 24M38 12a18 18 0 0 1 0 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M24 18v7" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/><circle cx="24" cy="30" r="1.8" fill="currentColor"/></svg>
+        </button>
+        <button class="luz" type="button" data-luz="pneu" aria-pressed="false" aria-label="Luz da pressão dos pneus">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 10c-5 5-6 10-5 16 1 4 0 8-2 12h34c-2-4-3-8-2-12 1-6 0-11-5-16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 16v9" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/><circle cx="24" cy="30" r="1.8" fill="currentColor"/></svg>
+        </button>
+      </div>
+
+      <div class="leitura" aria-live="polite">
+        <div class="leitura-vazia" data-vazia>
+          <p>Escolha uma das luzes ao lado.</p>
+        </div>
+        <div class="leitura-cheia" data-cheia hidden>
+          <p class="veredito" data-veredito></p>
+          <h3 data-nome></h3>
+          <p data-texto></p>
+          <a class="botao" data-whats-luz href="#">Mandar foto do painel no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="servicos" id="servicos" aria-labelledby="servicos-titulo">
+    <div class="servicos-cabeca">
+      <h2 id="servicos-titulo">Preço de partida antes de você sair de casa.</h2>
+      <p>O valor final depende da peça do seu carro, e chega no orçamento por foto antes de qualquer serviço.</p>
+    </div>
+    <table class="tabela">
+      <caption class="sr-only">Serviços, preço inicial e tempo médio</caption>
+      <thead><tr><th scope="col">Serviço</th><th scope="col">A partir de</th><th scope="col">Tempo médio</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Troca de óleo e filtro</th><td>R$ 189</td><td>40 min</td></tr>
+        <tr><th scope="row">Alinhamento e balanceamento</th><td>R$ 120</td><td>1 h</td></tr>
+        <tr><th scope="row">Pastilhas de freio, par dianteiro</th><td>R$ 260</td><td>1 h 30</td></tr>
+        <tr><th scope="row">Diagnóstico com scanner<span class="nota">Sai de graça se você fizer o serviço aqui</span></th><td>R$ 90</td><td>30 min</td></tr>
+        <tr><th scope="row">Higienização do ar-condicionado</th><td>R$ 150</td><td>1 h</td></tr>
+        <tr><th scope="row">Amortecedores e suspensão</th><td>Por orçamento</td><td>1 dia</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="vozes" aria-labelledby="vozes-titulo">
+    <h2 id="vozes-titulo" class="sr-only">O que dizem os clientes</h2>
+    <figure class="voz">
+      <blockquote><p>Outra oficina queria trocar os quatro amortecedores. Aqui me mandaram o vídeo: só os dois da frente estavam vazando.</p></blockquote>
+      <figcaption>Renata, Onix 2019</figcaption>
+    </figure>
+    <figure class="voz">
+      <blockquote><p>Vi a foto da pastilha gasta antes de aprovar. E a velha estava no porta-malas quando fui buscar.</p></blockquote>
+      <figcaption>Marcos, Saveiro 2015</figcaption>
+    </figure>
+  </section>
+
+  <section class="final" id="endereco" aria-labelledby="final-titulo">
+    <img class="final-foto" src="https://images.unsplash.com/photo-1613214149922-f1809c99b414?w=1920&q=70&auto=format" alt="" width="1920" height="1280" loading="lazy">
+    <div class="final-conteudo">
+      <h2 id="final-titulo">Sua próxima revisão, com foto de tudo.</h2>
+      <p>Diga o modelo e o ano do carro. A gente responde com horário e preço de partida.</p>
+      <a class="botao" data-whats="Oi! Quero agendar uma revisão. Meu carro é: " href="#">Agendar no WhatsApp</a>
+      <dl class="final-info">
+        <div><dt>Endereço</dt><dd>Rua das Oficinas, 120, Bairro Exemplo</dd></div>
+        <div><dt>Horário</dt><dd>Segunda a sexta, 7h30 às 18h. Sábado, 8h às 12h.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <p>Calibre Centro Automotivo. Site de demonstração: nome, números, preços e depoimentos são exemplos.</p>
+  <p>Fotos: Unsplash.</p>
+</footer>
+
+</body>
+</html>
