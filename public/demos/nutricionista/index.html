@@ -4,112 +4,98 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Marina Alves | Nutricionista (demonstração)</title>
+  <meta name="description" content="Página de demonstração de nutricionista: responda três perguntas, monte o prato e marque a consulta pelo WhatsApp.">
   <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    :root { --rosa: #c98b6b; --rosa-escuro: #a86b4d; --verde: #5f7a55; --fundo: #fdf8f4; --texto: #2e2a27; --suave: #6b625b; --borda: #eadfd5; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: "Inter", system-ui, sans-serif; background: var(--fundo); color: var(--texto); line-height: 1.65; }
-    h1, h2, h3 { font-family: "Fraunces", Georgia, serif; line-height: 1.2; }
-    a { color: inherit; }
-    .container { width: min(1060px, 100% - 32px); margin-inline: auto; }
-    .aviso { background: #2e2a27; color: #fdf8f4; text-align: center; font-size: .85rem; padding: 8px 16px; }
-    .aviso a { color: #f1c9b4; }
-    .topo { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
-    .logo { font-family: "Fraunces", serif; font-size: 1.3rem; font-weight: 700; color: var(--verde); }
-    .botao { display: inline-block; background: var(--verde); color: #fff; text-decoration: none; padding: 14px 28px; border-radius: 999px; font-weight: 600; transition: transform .15s, background .2s; }
-    .botao:hover { background: #4b6243; transform: translateY(-1px); }
-    .botao--pequeno { padding: 9px 18px; font-size: .9rem; }
-    .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; padding: 48px 0 80px; }
-    .hero h1 { font-size: clamp(2.1rem, 5vw, 3.3rem); }
-    .hero p { color: var(--suave); font-size: 1.1rem; margin: 18px 0 30px; }
-    .foto { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 200px 200px 24px 24px; box-shadow: 0 20px 40px rgba(46, 42, 39, .15); }
-    .numeros { display: flex; gap: 32px; margin-top: 32px; flex-wrap: wrap; }
-    .numeros strong { display: block; font-family: "Fraunces", serif; font-size: 1.8rem; color: var(--rosa-escuro); }
-    .numeros span { color: var(--suave); font-size: .9rem; }
-    section { padding: 72px 0; }
-    .clara { background: #fff; }
-    h2 { font-size: clamp(1.7rem, 3.5vw, 2.3rem); margin-bottom: 12px; }
-    .sub { color: var(--suave); margin-bottom: 36px; max-width: 600px; }
-    .grade { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
-    .card { background: var(--fundo); border: 1px solid var(--borda); border-radius: 20px; padding: 28px; }
-    .card h3 { font-size: 1.25rem; margin-bottom: 8px; color: var(--verde); }
-    .card p { color: var(--suave); }
-    .depo { background: #fff; border: 1px solid var(--borda); border-radius: 20px; padding: 28px; }
-    .depo p { font-style: italic; }
-    .depo span { display: block; margin-top: 14px; font-weight: 600; color: var(--rosa-escuro); }
-    .final { background: var(--verde); color: #fff; text-align: center; border-radius: 28px; padding: 56px 24px; }
-    .final p { opacity: .9; margin: 10px 0 26px; }
-    .final .botao { background: #fff; color: var(--verde); }
-    footer { text-align: center; color: var(--suave); font-size: .85rem; padding: 32px 0; }
-    .whats { position: fixed; right: 20px; bottom: 20px; width: 58px; height: 58px; border-radius: 50%; background: #25d366; display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0,0,0,.2); }
-    @media (max-width: 760px) { .hero { grid-template-columns: 1fr; } .foto { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 200px 200px 24px 24px; box-shadow: 0 20px 40px rgba(46, 42, 39, .15); } }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gabarito:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <div class="aviso">Projeto demonstrativo: nome, textos e dados são fictícios. <a href="../../">Voltar ao portfólio</a></div>
+  <div class="aviso"><span>Projeto demonstrativo: nome, textos e dados são fictícios.</span> <a href="../../#projetos">Voltar ao portfólio</a></div>
 
-  <div class="container">
-    <header class="topo">
-      <span class="logo">Marina Alves</span>
-      <a class="botao botao--pequeno" href="#agendar">Agendar consulta</a>
-    </header>
+  <header class="topo">
+    <a class="marca" href="#inicio">Marina Alves</a>
+    <a class="botao botao--pequeno" href="https://wa.me/5511910465371?text=Ol%C3%A1%2C%20Marina!%20Quero%20marcar%20uma%20consulta.%20(p%C3%A1gina%20de%20demonstra%C3%A7%C3%A3o)" target="_blank" rel="noopener">Marcar consulta</a>
+  </header>
 
-    <div class="hero">
-      <div>
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero__texto">
         <h1>Comer bem pode ser simples, gostoso e caber na sua rotina</h1>
         <p>Nutricionista com atendimento presencial e online. Planos alimentares feitos para a sua vida real, sem dieta impossível.</p>
-        <a class="botao" href="#agendar">Quero agendar minha consulta</a>
-        <div class="numeros">
-          <div><strong>+500</strong><span>pacientes atendidos</span></div>
-          <div><strong>8 anos</strong><span>de experiência</span></div>
-          <div><strong>Online</strong><span>e presencial</span></div>
+        <div class="acoes">
+          <a class="botao" href="#prato">Montar meu prato</a>
+          <a class="link" href="#duvidas">Como é a primeira consulta?</a>
         </div>
       </div>
-      <img class="foto" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=70" alt="Prato colorido com legumes, frutas e grãos">
-    </div>
-  </div>
+      <img class="hero__foto" src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=70" alt="Prato colorido com legumes, frutas e grãos" width="1200" height="800" fetchpriority="high">
+    </section>
 
-  <section class="clara">
-    <div class="container">
-      <h2>Como posso te ajudar</h2>
-      <p class="sub">Cada plano começa por uma conversa sobre a sua rotina, seus gostos e seus objetivos.</p>
-      <div class="grade">
-        <div class="card"><h3>Emagrecimento</h3><p>Perda de peso com saúde, sem cortar tudo o que você gosta.</p></div>
-        <div class="card"><h3>Nutrição esportiva</h3><p>Alimentação pensada para o seu treino e para ganhar resultado.</p></div>
-        <div class="card"><h3>Reeducação alimentar</h3><p>Hábitos novos que ficam, para você e para a sua família.</p></div>
+    <section class="prato-secao" id="prato" aria-labelledby="prato-titulo">
+      <div>
+        <h2 id="prato-titulo">Três respostas e o prato está servido</h2>
+        <p class="apoio">Conte como é o seu dia. No fim, as respostas vão prontas para o WhatsApp da Marina e a conversa já começa pelo que importa.</p>
       </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="container">
-      <h2>O que dizem os pacientes</h2>
-      <p class="sub">Depoimentos ilustrativos.</p>
-      <div class="grade">
-        <div class="depo"><p>"Pela primeira vez consegui seguir um plano até o fim. Tudo encaixou na minha rotina corrida."</p><span>Paciente A.</span></div>
-        <div class="depo"><p>"Melhorei meu rendimento no treino e perdi 6 kg em 4 meses, comendo de tudo."</p><span>Paciente B.</span></div>
-        <div class="depo"><p>"O atendimento online é prático e o acompanhamento pelo WhatsApp faz toda a diferença."</p><span>Paciente C.</span></div>
+      <svg class="prato" viewBox="-56 0 432 320" aria-hidden="true">
+        <circle cx="160" cy="160" r="156" fill="#fff" stroke="#d5ddd8" stroke-width="2"/>
+        <circle cx="160" cy="160" r="122" fill="#f8faf9" stroke="#d5ddd8" stroke-width="2"/>
+        <!-- lugares marcados no prato vazio, e talheres -->
+        <path d="M160 48v224M160 160h112" fill="none" stroke="#a9b7b0" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round"/>
+        <g fill="none" stroke="#8b9a93" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M-46 72v34a16 16 0 0 0 32 0V72M-30 72v176M362 248V72c-20 12-26 48-22 88h22"/></g>
+        <!-- metade: verduras e legumes -->
+        <g class="porcao">
+          <path d="M154 48a112 112 0 0 0 0 224z" fill="#6d9a55"/>
+          <g fill="#4f7f42"><path d="M140 66c-34 4-54 26-56 58 30 2 54-20 56-58z"/><path d="M66 132c-8 34 6 60 36 72 12-30-4-60-36-72z"/><path d="M146 262c-32-2-54-18-60-46 30-8 54 12 60 46z"/></g>
+          <g fill="none" stroke="#a9cb8c" stroke-width="2.5" stroke-linecap="round"><path d="M134 74c-10 20-24 34-42 44M72 142c8 20 16 36 26 52M138 252c-12-14-26-24-44-32"/></g>
+          <g fill="#cf3b30"><circle cx="128" cy="142" r="15"/><circle cx="122" cy="186" r="13"/><circle cx="96" cy="136" r="10"/></g>
+          <g fill="#f08a7c"><circle cx="123" cy="137" r="4"/><circle cx="118" cy="182" r="3.5"/><circle cx="93" cy="133" r="3"/></g>
+          <g><circle cx="136" cy="222" r="13" fill="#86204c"/><circle cx="136" cy="222" r="7.5" fill="none" stroke="#c46a90" stroke-width="2"/></g>
+        </g>
+        <!-- um quarto: arroz e milho -->
+        <g class="porcao">
+          <path d="M166 48a112 112 0 0 1 106 106H166z" fill="#efe3c4"/>
+          <g fill="#fffdf4"><ellipse cx="186" cy="72" rx="8" ry="4" transform="rotate(20 186 72)"/><ellipse cx="210" cy="86" rx="8" ry="4" transform="rotate(-30 210 86)"/><ellipse cx="184" cy="98" rx="8" ry="4" transform="rotate(60 184 98)"/><ellipse cx="236" cy="104" rx="8" ry="4" transform="rotate(10 236 104)"/><ellipse cx="208" cy="116" rx="8" ry="4" transform="rotate(-15 208 116)"/><ellipse cx="184" cy="134" rx="8" ry="4" transform="rotate(5 184 134)"/><ellipse cx="252" cy="136" rx="8" ry="4" transform="rotate(70 252 136)"/><ellipse cx="226" cy="140" rx="8" ry="4" transform="rotate(-40 226 140)"/></g>
+          <g fill="#e8b73a"><circle cx="200" cy="66" r="5"/><circle cx="226" cy="88" r="5"/><circle cx="196" cy="116" r="5"/><circle cx="240" cy="122" r="5"/><circle cx="210" cy="140" r="5"/><circle cx="176" cy="84" r="5"/></g>
+        </g>
+        <!-- um quarto: ovo e grão-de-bico -->
+        <g class="porcao">
+          <path d="M166 272a112 112 0 0 0 106-106H166z" fill="#d9a66b"/>
+          <g fill="#edc791"><circle cx="248" cy="182" r="9"/><circle cx="256" cy="202" r="8"/><circle cx="182" cy="248" r="9"/><circle cx="202" cy="252" r="8"/><circle cx="234" cy="224" r="9"/><circle cx="222" cy="240" r="8"/></g>
+          <ellipse cx="200" cy="200" rx="30" ry="25" fill="#fff" transform="rotate(-35 200 200)"/><circle cx="198" cy="202" r="13" fill="#f0a92b"/>
+        </g>
+      </svg>
+      <div class="perguntas" data-perguntas>
+        <a class="botao" href="https://wa.me/5511910465371" target="_blank" rel="noopener">Marcar consulta no WhatsApp</a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="agendar">
-    <div class="container">
-      <div class="final">
-        <h2>Vamos começar?</h2>
-        <p>Agende sua primeira consulta pelo WhatsApp. A resposta é rápida.</p>
-        <a class="botao" href="https://wa.me/5511910465371?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20de%20demonstra%C3%A7%C3%A3o%20da%20nutricionista" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+    <section class="acomp" aria-labelledby="acomp-titulo">
+      <h2 id="acomp-titulo">Um acompanhamento para cada momento</h2>
+      <div class="acomp__linha"><h3>Emagrecimento</h3><p>Perda de peso com saúde, sem cortar tudo o que você gosta.</p><p>Plano ajustado a cada retorno, com trocas para fim de semana e viagem.</p></div>
+      <div class="acomp__linha"><h3>Nutrição esportiva</h3><p>Alimentação pensada para o seu treino e para ganhar resultado.</p><p>O que comer antes e depois, de acordo com o horário em que você treina.</p></div>
+      <div class="acomp__linha"><h3>Reeducação alimentar</h3><p>Hábitos novos que ficam, para você e para a sua família.</p><p>Lista de compras e cardápio da semana que servem para a casa toda.</p></div>
+    </section>
+
+    <section class="duvidas" id="duvidas" aria-labelledby="duvidas-titulo">
+      <h2 id="duvidas-titulo">Antes da primeira consulta</h2>
+      <div>
+        <details open><summary>Como é a primeira consulta?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg></summary><p>Uma conversa de 50 minutos sobre a sua rotina, seus gostos e seus objetivos. O plano sai dessa conversa, e chega para você em até três dias.</p></details>
+        <details><summary>Preciso levar exames?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg></summary><p>Se tiver exames de sangue dos últimos seis meses, leve. Se não tiver, a consulta acontece do mesmo jeito.</p></details>
+        <details><summary>Vou ter que parar de comer o que gosto?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg></summary><p>Não. O plano começa pelo que você já come e muda aos poucos, em quantidade e combinação.</p></details>
+        <details><summary>A consulta online funciona igual?<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v14M3 10h14"/></svg></summary><p>Sim. É por vídeo, com o mesmo tempo, e o plano chega pelo WhatsApp.</p></details>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <footer>Marina Alves · Nutricionista · página de demonstração criada por <a href="../../">Nickolas Berg</a> · Foto: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></footer>
+    <section class="final">
+      <h2>Vamos começar?</h2>
+      <p>Marque sua primeira consulta pelo WhatsApp.</p>
+      <a class="botao" href="https://wa.me/5511910465371?text=Ol%C3%A1%2C%20Marina!%20Quero%20marcar%20a%20primeira%20consulta.%20(p%C3%A1gina%20de%20demonstra%C3%A7%C3%A3o)" target="_blank" rel="noopener">Marcar consulta no WhatsApp</a>
+    </section>
+  </main>
 
-  <a class="whats" href="https://wa.me/5511910465371?text=Ol%C3%A1%2C%20vi%20a%20p%C3%A1gina%20de%20demonstra%C3%A7%C3%A3o%20da%20nutricionista" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
-    <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
-  </a>
+  <footer class="rodape"><span>Marina Alves, nutricionista. Foto: Unsplash.</span><a href="../../">Página criada por Nickolas Berg</a></footer>
 </body>
 </html>

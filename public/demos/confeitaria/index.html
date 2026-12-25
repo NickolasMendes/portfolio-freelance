@@ -4,68 +4,126 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Doce Lar Confeitaria (demonstração)</title>
+  <meta name="description" content="Site de demonstração de confeitaria: monte o bolo por camadas, veja o preço e mande o pedido pelo WhatsApp.">
   <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Shrikhand&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <div class="aviso">Projeto demonstrativo: nome, textos, preços e endereço são fictícios. <a href="../../">Voltar ao portfólio</a></div>
+  <div class="aviso"><span>Projeto demonstrativo: nome, textos, preços e endereço são fictícios.</span> <a href="../../#projetos">Voltar ao portfólio</a></div>
 
   <header class="topo">
-    <div class="container topo__linha">
-      <a class="logo" href="index.html">Doce Lar<span>.</span></a>
-      <nav class="menu">
-        <a href="index.html" aria-current="page">Início</a>
-        <a href="cardapio.html">Cardápio</a>
-        <a href="contato.html">Contato</a>
-      </nav>
-    </div>
+    <a class="logo" href="index.html">Doce Lar</a>
+    <nav class="menu" aria-label="Páginas">
+      <a href="index.html" aria-current="page">Início</a>
+      <a href="cardapio.html">Cardápio</a>
+      <a href="contato.html">Contato</a>
+    </nav>
   </header>
 
   <main>
-    <section class="container hero">
-      <div>
+    <section class="hero renda">
+      <div class="hero__texto">
         <h1>Bolos e doces feitos em casa, com cara de festa</h1>
         <p>Confeitaria artesanal sob encomenda. Bolos decorados, doces finos e kits de festa, com ingredientes de verdade e entrega na região.</p>
-        <div class="hero__acoes">
-          <a class="botao" href="cardapio.html">Ver cardápio</a>
-          <a class="botao botao--rosa" href="contato.html">Fazer encomenda</a>
+        <div class="acoes">
+          <a class="botao" href="#monte">Montar meu bolo</a>
+          <a class="link" href="cardapio.html">Ver cardápio</a>
         </div>
       </div>
-      <img class="ilustra" src="https://images.unsplash.com/photo-1622621746668-59fb299bc4d7?auto=format&fit=crop&w=800&q=70" alt="Bolo de morango inteiro decorado">
+      <img class="hero__foto" src="https://images.unsplash.com/photo-1622621746668-59fb299bc4d7?auto=format&fit=crop&w=1100&q=70" alt="Bolo de morango inteiro decorado" width="1100" height="1100" fetchpriority="high">
     </section>
 
-    <section class="secao secao--branca">
-      <div class="container">
-        <h2>Os mais pedidos</h2>
-        <p class="sub">Uma amostra do que sai do nosso forno toda semana.</p>
-        <div class="grade">
-          <article class="card"><img class="card__img" src="https://images.unsplash.com/photo-1602663491496-73f07481dbea?auto=format&fit=crop&w=600&q=70" alt="Fatia de bolo de morango com chantilly" loading="lazy"><div class="card__corpo"><h3>Bolo de morango</h3><p>Massa de baunilha, creme de leite ninho e morangos frescos.</p></div></article>
-          <article class="card"><img class="card__img" src="https://images.unsplash.com/photo-1702982852429-e0d0b27eb990?auto=format&fit=crop&w=600&q=70" alt="Brigadeiros com granulado" loading="lazy"><div class="card__corpo"><h3>Brigadeiro gourmet</h3><p>Chocolate belga, em caixas de 12, 25 ou 50 unidades.</p></div></article>
-          <article class="card"><img class="card__img" src="https://images.unsplash.com/photo-1534119428213-bd2626145164?auto=format&fit=crop&w=600&q=70" alt="Docinhos coloridos de festa" loading="lazy"><div class="card__corpo"><h3>Kit festa</h3><p>Bolo, docinhos e salgados para até 20 pessoas.</p></div></article>
+    <section class="monte" id="monte" aria-labelledby="monte-titulo">
+      <div class="monte__titulo">
+        <h2 id="monte-titulo">Monte o seu, camada por camada</h2>
+        <p class="apoio">O preço muda junto. No fim, o pedido vai pronto para o nosso WhatsApp e a gente confirma os detalhes por lá.</p>
+      </div>
+      <div class="monte__vista">
+        <svg class="bolo" viewBox="40 34 320 314" aria-hidden="true">
+          <path d="M184 306h32l10 32h-52z" fill="#dcb9bd"/><ellipse cx="200" cy="338" rx="62" ry="8" fill="#dcb9bd"/>
+          <rect x="44" y="298" width="312" height="13" rx="6.5" fill="#f0d3d6"/>
+          <g class="bolo__escala">
+            <rect data-parte="massa" x="84" y="250" width="232" height="48" rx="7" fill="#f3d79b"/>
+            <rect data-parte="recheio" x="80" y="232" width="240" height="20" rx="10" fill="#fff6e2" stroke="#45241c" stroke-opacity=".14"/>
+            <rect data-parte="massa" x="84" y="186" width="232" height="48" rx="7" fill="#f3d79b"/>
+            <rect data-parte="recheio" x="80" y="168" width="240" height="20" rx="10" fill="#fff6e2" stroke="#45241c" stroke-opacity=".14"/>
+            <rect data-parte="massa" x="84" y="122" width="232" height="48" rx="7" fill="#f3d79b"/>
+            <path data-parte="cobertura" d="M76 118c0-22 14-32 34-32h180c20 0 34 10 34 32v18c0 9-14 9-14 0 0-9-15-9-15 0v24c0 10-17 10-17 0v-20c0-9-16-9-16 0v8c0 10-17 10-17 0v-9c0-9-16-9-16 0v32c0 10-18 10-18 0v-30c0-9-16-9-16 0v12c0 10-17 10-17 0v-14c0-9-16-9-16 0v22c0 10-17 10-17 0v-24c0-9-15-9-15 0v10c0 10-17 10-17 0v-11c0-9-15-9-15 0 0 10-14 10-14 0z" fill="#fff" stroke="#45241c" stroke-opacity=".16"/>
+            <g fill="#c42445"><path d="M134 88c-16-8-19-24-11-32 7-6 15-6 22 0 8 8 5 24-11 32z"/><path d="M200 88c-19-9-22-28-13-37 8-7 18-7 26 0 9 9 6 28-13 37z"/><path d="M266 88c-16-8-19-24-11-32 7-6 15-6 22 0 8 8 5 24-11 32z"/></g>
+            <g fill="#5d8a45"><path d="M134 54l-12-5 8-2 4-8 4 8 8 2z"/><path d="M200 48l-14-6 9-2 5-9 5 9 9 2z"/><path d="M266 54l-12-5 8-2 4-8 4 8 8 2z"/></g>
+            <g fill="#f7c9d1"><circle cx="129" cy="65" r="1.6"/><circle cx="138" cy="69" r="1.6"/><circle cx="194" cy="61" r="1.8"/><circle cx="205" cy="66" r="1.8"/><circle cx="199" cy="75" r="1.8"/><circle cx="261" cy="65" r="1.6"/><circle cx="270" cy="69" r="1.6"/></g>
+          </g>
+        </svg>
+        <p class="total" data-total>R$ 190</p>
+        <p class="resumo" data-resumo aria-live="polite">Massa de baunilha, recheio de creme de ninho e chantilly. 2 kg, até 20 pessoas.</p>
+      </div>
+      <form data-monte novalidate>
+        <fieldset>
+          <legend>Massa</legend>
+          <div class="opcoes">
+            <label class="op"><input type="radio" name="massa" value="baunilha" checked><span class="cor cor--baunilha" aria-hidden="true"></span>Baunilha</label>
+            <label class="op"><input type="radio" name="massa" value="chocolate"><span class="cor cor--chocolate" aria-hidden="true"></span>Chocolate</label>
+            <label class="op"><input type="radio" name="massa" value="velvet"><span class="cor cor--velvet" aria-hidden="true"></span>Red velvet</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Recheio</legend>
+          <div class="opcoes">
+            <label class="op"><input type="radio" name="recheio" value="ninho" checked><span class="cor cor--ninho" aria-hidden="true"></span>Creme de ninho</label>
+            <label class="op"><input type="radio" name="recheio" value="brigadeiro"><span class="cor cor--brigadeiro" aria-hidden="true"></span>Brigadeiro</label>
+            <label class="op"><input type="radio" name="recheio" value="geleia"><span class="cor cor--geleia" aria-hidden="true"></span>Morango</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Cobertura</legend>
+          <div class="opcoes">
+            <label class="op"><input type="radio" name="cobertura" value="chantilly" checked><span class="cor cor--chantilly" aria-hidden="true"></span>Chantilly</label>
+            <label class="op"><input type="radio" name="cobertura" value="ganache"><span class="cor cor--ganache" aria-hidden="true"></span>Ganache</label>
+            <label class="op"><input type="radio" name="cobertura" value="rosa"><span class="cor cor--rosa" aria-hidden="true"></span>Glacê rosa</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Tamanho</legend>
+          <div class="opcoes">
+            <label class="op"><input type="radio" name="peso" value="1">1 kg, 10 pessoas</label>
+            <label class="op"><input type="radio" name="peso" value="2" checked>2 kg, 20 pessoas</label>
+            <label class="op"><input type="radio" name="peso" value="3">3 kg, 30 pessoas</label>
+          </div>
+        </fieldset>
+        <div class="data">
+          <label class="rotulo" for="data">Para quando? (se já souber)</label>
+          <input id="data" name="data" type="date" aria-describedby="data-erro">
+          <p id="data-erro" role="alert"></p>
         </div>
+        <button class="botao" type="submit">Mandar meu bolo no WhatsApp</button>
+        <p class="enviado" role="status"></p>
+      </form>
+    </section>
+
+    <section class="pedidos renda" aria-labelledby="pedidos-titulo">
+      <h2 id="pedidos-titulo">Os mais pedidos</h2>
+      <div class="vitrine">
+        <article class="item"><img src="https://images.unsplash.com/photo-1602663491496-73f07481dbea?auto=format&fit=crop&w=1000&q=70" alt="Fatia de bolo de morango com chantilly" width="1000" height="800" loading="lazy"><div><h3>Bolo de morango</h3><p>Massa de baunilha, creme de leite ninho e morangos frescos.</p><a class="link" href="?massa=baunilha&amp;recheio=ninho&amp;cobertura=chantilly#monte">Montar a partir deste</a></div></article>
+        <article class="item"><img src="https://images.unsplash.com/photo-1702982852429-e0d0b27eb990?auto=format&fit=crop&w=700&q=70" alt="Brigadeiros com granulado" width="700" height="467" loading="lazy"><div><h3>Brigadeiro gourmet</h3><p>Chocolate belga, em caixas de 12, 25 ou 50 unidades.</p></div></article>
+        <article class="item"><img src="https://images.unsplash.com/photo-1534119428213-bd2626145164?auto=format&fit=crop&w=700&q=70" alt="Docinhos coloridos de festa" width="700" height="467" loading="lazy"><div><h3>Kit festa</h3><p>Bolo, docinhos e salgados para até 20 pessoas.</p></div></article>
       </div>
     </section>
 
-    <section class="secao">
-      <div class="container diferenciais">
-        <div><strong>Feito na hora</strong><span>Nada congelado, tudo produzido para a sua data.</span></div>
-        <div><strong>Entrega na região</strong><span>Levamos até você com cuidado.</span></div>
-        <div><strong>Do seu jeito</strong><span>Sabores e decoração personalizados.</span></div>
-      </div>
-    </section>
-
-    <section class="secao">
-      <div class="container faixa">
-        <h2>Tem uma data especial chegando?</h2>
-        <p>Encomendas com pelo menos 3 dias de antecedência.</p>
-        <a class="botao botao--rosa" href="contato.html">Quero encomendar</a>
-      </div>
+    <section class="combinado" aria-labelledby="combinado-titulo">
+      <h2 id="combinado-titulo">Tem uma data especial chegando?</h2>
+      <dl>
+        <div><dt>Antecedência</dt><dd>Encomendas com pelo menos 3 dias. Nada congelado, tudo produzido para a sua data.</dd></div>
+        <div><dt>Entrega</dt><dd>Até 5 km, com taxa conforme a distância, ou retirada com hora marcada.</dd></div>
+        <div><dt>Do seu jeito</dt><dd>Decoração com tema personalizado sob consulta.</dd></div>
+      </dl>
     </section>
   </main>
 
-  <footer class="rodape">Doce Lar Confeitaria · página de demonstração criada por <a href="../../">Nickolas Berg</a> · Fotos: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></footer>
+  <footer class="rodape"><span>Doce Lar Confeitaria. Fotos: Unsplash.</span><a href="../../">Site criado por Nickolas Berg</a></footer>
 </body>
 </html>

@@ -1,6 +1,6 @@
-// Numero de exemplo: trocar pelo WhatsApp real do cliente.
-const WHATS = "5511900000000";
-const linkWhats = (texto) => `https://wa.me/${WHATS}?text=${encodeURIComponent(texto)}`;
+// Demonstração: os botões abrem o WhatsApp do Nickolas.
+const WHATS = "5511910465371";
+const linkWhats = (texto) => `https://wa.me/${WHATS}?text=${encodeURIComponent(`${texto} (página de demonstração)`)}`;
 
 document.querySelectorAll("[data-whats]").forEach((a) => {
   a.href = linkWhats(a.dataset.whats);

@@ -4,44 +4,43 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contato | Doce Lar Confeitaria (demonstração)</title>
+  <meta name="description" content="Contato de demonstração: horário, endereço, entrega e WhatsApp da confeitaria.">
   <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Shrikhand&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <div class="aviso">Projeto demonstrativo: nome, textos, preços e endereço são fictícios. <a href="../../">Voltar ao portfólio</a></div>
+  <div class="aviso"><span>Projeto demonstrativo: nome, textos, preços e endereço são fictícios.</span> <a href="../../#projetos">Voltar ao portfólio</a></div>
 
   <header class="topo">
-    <div class="container topo__linha">
-      <a class="logo" href="index.html">Doce Lar<span>.</span></a>
-      <nav class="menu">
-        <a href="index.html">Início</a>
-        <a href="cardapio.html">Cardápio</a>
-        <a href="contato.html" aria-current="page">Contato</a>
-      </nav>
-    </div>
+    <a class="logo" href="index.html">Doce Lar</a>
+    <nav class="menu" aria-label="Páginas">
+      <a href="index.html">Início</a>
+      <a href="cardapio.html">Cardápio</a>
+      <a href="contato.html" aria-current="page">Contato</a>
+    </nav>
   </header>
 
   <main>
-    <section class="secao">
-      <div class="container">
-        <h2>Encomendas e contato</h2>
-        <p class="sub">O jeito mais rápido é pelo WhatsApp. Respondemos em poucos minutos no horário de atendimento.</p>
-        <div class="contato">
-          <dl>
-            <div><dt>WhatsApp</dt><dd><a class="botao" href="https://wa.me/5511910465371?text=Ol%C3%A1%2C%20vi%20o%20site%20de%20demonstra%C3%A7%C3%A3o%20da%20confeitaria" target="_blank" rel="noopener">Encomendar pelo WhatsApp</a></dd></div>
-            <div><dt>Horário</dt><dd>Terça a sábado, das 9h às 18h</dd></div>
-            <div><dt>Endereço</dt><dd>Rua Exemplo, 123, São Paulo, SP (retirada com hora marcada)</dd></div>
-            <div><dt>Entrega</dt><dd>Até 5 km, taxa conforme a distância</dd></div>
-          </dl>
-          <div class="mapa" aria-label="Espaço do mapa">mapa do Google aqui</div>
-        </div>
+    <section class="contato">
+      <div class="contato__texto">
+        <h1>Encomendas e contato</h1>
+        <p>O jeito mais rápido é pelo WhatsApp, dentro do horário de atendimento. <span class="situacao" data-situacao></span></p>
+        <a class="botao" href="https://wa.me/5511910465371?text=Ol%C3%A1%21%20Quero%20fazer%20uma%20encomenda.%20%28site%20de%20demonstra%C3%A7%C3%A3o%29" target="_blank" rel="noopener">Encomendar no WhatsApp</a>
+        <dl>
+          <div><dt>Horário</dt><dd>Terça a sábado, das 9h às 18h</dd></div>
+          <div><dt>Endereço</dt><dd>Rua Exemplo, 123, São Paulo, SP (retirada com hora marcada)</dd></div>
+          <div><dt>Entrega</dt><dd>Até 5 km, taxa conforme a distância</dd></div>
+        </dl>
       </div>
+      <img class="contato__foto" src="https://images.unsplash.com/photo-1449049607083-e29383d58423?auto=format&fit=crop&w=1000&q=70" alt="Caixa de presente com biscoitos" width="1000" height="1000">
     </section>
   </main>
 
-  <footer class="rodape">Doce Lar Confeitaria · página de demonstração criada por <a href="../../">Nickolas Berg</a></footer>
+  <footer class="rodape"><span>Doce Lar Confeitaria. Fotos: Unsplash.</span><a href="../../">Site criado por Nickolas Berg</a></footer>
 </body>
 </html>

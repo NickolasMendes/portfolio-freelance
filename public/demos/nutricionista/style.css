@@ -1,0 +1,116 @@
+/* Marina Alves, nutricionista (demonstração).
+   Mundo do assunto: prato de porcelana, beterraba, folha, milho. Tom calmo: movimento curto, sem quique. */
+@font-face { font-family: "Gabarito Reserva"; src: local("Arial"); size-adjust: 97%; }
+@font-face { font-family: "Atkinson Reserva"; src: local("Arial"); size-adjust: 101%; }
+:root {
+  --porcelana: #f3f6f4;
+  --branco: #ffffff;
+  --tinta: #26302b;
+  --tinta-2: #52605a;
+  --beterraba: #86204c;
+  --beterraba-2: #6c173c;
+  --folha: #3f6b3a;
+  --milho: #e8b73a;
+  --linha: #d5ddd8;
+
+  --f-titulo: "Gabarito", "Gabarito Reserva", sans-serif;
+  --f-texto: "Atkinson Hyperlegible", "Atkinson Reserva", sans-serif;
+  --sai: cubic-bezier(0.23, 1, 0.32, 1);
+  --lateral: clamp(1.25rem, 6vw, 6rem);
+  --secao: clamp(4rem, 9vw, 7.5rem);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
+body { font: 400 1.0625rem/1.6 var(--f-texto); background: var(--porcelana); color: var(--tinta); }
+h1, h2, h3, legend { font-family: var(--f-titulo); font-weight: 700; line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
+h2 { font-size: clamp(1.9rem, 1.3rem + 2.4vw, 3.1rem); }
+p { text-wrap: pretty; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: .2em; }
+::selection { background: var(--beterraba); color: #fff; }
+:focus-visible { outline: 3px solid var(--milho); outline-offset: 3px; border-radius: 6px; }
+
+.aviso { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; column-gap: .75rem; background: var(--tinta); color: #e9eeeb; font-size: .875rem; padding: .25rem 1rem; text-align: center; }
+.aviso a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; }
+
+.topo { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .75rem var(--lateral); background: var(--porcelana); border-bottom: 1px solid var(--linha); }
+.marca { display: inline-flex; align-items: center; min-height: 2.75rem; font: 700 1.3rem/1 var(--f-titulo); letter-spacing: -.02em; text-decoration: none; }
+
+.botao { display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: .75rem 1.5rem; border: 0; border-radius: 12px; background: var(--beterraba); color: #fff; font: 700 1.0625rem/1.2 var(--f-texto); text-decoration: none; text-align: center; cursor: pointer; transition: background-color .2s ease, transform .14s var(--sai); }
+.botao:hover { background: var(--beterraba-2); }
+.botao:active { transform: scale(.97); }
+.botao--pequeno { min-height: 2.75rem; padding: .5rem 1rem; font-size: 1rem; }
+.link { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--beterraba); }
+
+/* Topo: a foto do prato encosta na borda da tela */
+.hero { display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; background: var(--branco); }
+.hero__texto { padding: clamp(3rem, 6vw, 5.5rem) clamp(2rem, 5vw, 5rem) clamp(3rem, 6vw, 5.5rem) var(--lateral); }
+.hero h1 { font-size: clamp(2.5rem, 1.4rem + 4vw, 4.6rem); letter-spacing: -.035em; line-height: 1; }
+.hero__texto > p { margin: 1.5rem 0 2rem; font-size: 1.1875rem; color: var(--tinta-2); max-width: 34rem; }
+.acoes { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
+.hero__foto { width: 100%; height: 100%; min-height: 36rem; object-fit: cover; object-position: 55% 50%; }
+
+/* Prato: cada resposta serve uma parte */
+.prato-secao { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; gap: 0 clamp(2rem, 6vw, 6rem); padding: var(--secao) var(--lateral); }
+.prato-secao h2 { margin-bottom: .75rem; }
+.apoio { color: var(--tinta-2); max-width: 36rem; }
+.prato { grid-column: 2; grid-row: 1 / span 2; align-self: center; width: min(34rem, 100%); justify-self: center; height: auto; }
+.porcao { opacity: 0; transform: scale(.95); transform-origin: 160px 160px; transition: opacity .3s var(--sai), transform .3s var(--sai); }
+.porcao.servida { opacity: 1; transform: none; }
+
+.perguntas { margin-top: 2rem; min-height: 21rem; }
+.perguntas fieldset { border: 0; min-width: 0; }
+.perguntas .entra { animation: entra .28s var(--sai); }
+@keyframes entra { from { opacity: 0; transform: translateX(10px); } }
+.passo { color: var(--tinta-2); font-size: .9375rem; margin-bottom: .5rem; font-variant-numeric: tabular-nums; }
+legend, .resultado h3 { font-size: 1.5rem; }
+legend { margin-bottom: 1rem; }
+legend:focus, .resultado h3:focus { outline: none; }
+.opcoes { display: grid; gap: .5rem; }
+.opcao { display: flex; align-items: center; min-height: 3.5rem; width: 100%; padding: .75rem 1.25rem; border: 1.5px solid #a9b7b0; border-radius: 12px; background: var(--branco); color: var(--tinta); font: 400 1.0625rem/1.3 var(--f-texto); text-align: left; cursor: pointer; transition: border-color .15s ease, background-color .15s ease, transform .14s var(--sai); }
+.opcao:hover { border-color: var(--beterraba); }
+.opcao:active { transform: scale(.98); }
+.opcao[aria-pressed="true"] { border-color: var(--beterraba); background: #f8e9ef; }
+.voltar { margin-top: .75rem; background: none; border: 0; font: 700 1rem var(--f-texto); color: var(--tinta); cursor: pointer; }
+.resultado p { margin: .75rem 0; max-width: 34rem; }
+.resultado .botao { margin-top: .75rem; }
+.resultado .voltar { display: flex; }
+.enviado { color: var(--folha); font-weight: 700; }
+
+/* Acompanhamentos em linhas, não em cards */
+.acomp { background: var(--branco); padding: var(--secao) var(--lateral); }
+.acomp h2 { margin-bottom: 2.5rem; max-width: 18ch; }
+.acomp__linha { display: grid; grid-template-columns: 1fr 1.2fr 1.2fr; gap: 1rem 3rem; padding: 1.75rem 0; border-top: 1px solid var(--linha); }
+.acomp__linha h3 { font-size: 1.5rem; color: var(--folha); }
+.acomp__linha p:last-child { color: var(--tinta-2); }
+
+.duvidas { display: grid; grid-template-columns: 1fr 1.6fr; gap: 2rem clamp(2rem, 6vw, 6rem); padding: var(--secao) var(--lateral); }
+.duvidas details { border-top: 1px solid var(--linha); }
+.duvidas details:last-child { border-bottom: 1px solid var(--linha); }
+.duvidas summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 4rem; padding: .75rem 0; font-weight: 700; font-size: 1.125rem; cursor: pointer; list-style: none; }
+.duvidas summary::-webkit-details-marker { display: none; }
+.duvidas summary svg { flex: none; width: 1.25rem; height: 1.25rem; fill: none; stroke: var(--beterraba); stroke-width: 2.5; stroke-linecap: round; transition: transform .2s var(--sai); }
+.duvidas details[open] summary svg { transform: rotate(45deg); }
+.duvidas details p { padding: 0 2rem 1.25rem 0; color: var(--tinta-2); max-width: 40rem; }
+
+.final { background: var(--beterraba); color: #fff; padding: var(--secao) var(--lateral); }
+.final p { margin: 1rem 0 2rem; font-size: 1.1875rem; color: #f7dfe8; max-width: 36rem; }
+.final .botao { background: #fff; color: var(--beterraba-2); }
+.final .botao:hover { background: #f8e9ef; }
+
+.rodape { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 2rem; padding: 1rem var(--lateral); font-size: .9375rem; color: var(--tinta-2); }
+.rodape > * { display: inline-flex; align-items: center; min-height: 2.75rem; }
+
+@media (max-width: 860px) {
+  .hero, .prato-secao, .duvidas { grid-template-columns: 1fr; }
+  .hero__foto { min-height: 0; height: 40svh; order: -1; }
+  .hero__texto { padding: 2rem var(--lateral) 3rem; }
+  .hero h1 { line-height: 1.04; }
+  .prato { grid-column: auto; grid-row: auto; width: min(17rem, 80%); margin-top: 1.5rem; }
+  .perguntas { margin-top: 1.5rem; }
+  .acomp__linha { grid-template-columns: 1fr; gap: .5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  html { scroll-behavior: auto; }
+}

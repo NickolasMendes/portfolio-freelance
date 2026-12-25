@@ -43,8 +43,10 @@
 <body>
   <header class="topo">
     <a class="marca" href="#inicio">Nickolas Berg</a>
-    <nav class="menu" aria-label="Seções">
+    <button type="button" class="menu-botao" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+    <nav class="menu" id="menu" aria-label="Seções">
       <a href="#seu-negocio">Seu negócio</a>
+      <a href="#servicos">Serviços</a>
       <a href="#projetos">Projetos</a>
       <a href="#sobre">Sobre</a>
       <a href="#como-trabalho">Como trabalho</a>
@@ -110,22 +112,22 @@
             <li>Plano mensal de escova e tratamento</li>
           </ul>
           <a class="botao" data-campo="botao" href="https://wa.me/5511910465371">Quero uma página assim</a>
+          <a class="link-escuro" data-campo="exemplo" href="demos/oficina/" hidden>Abrir o exemplo pronto</a>
         </div>
       </div>
 
       <div class="celular" aria-hidden="true">
         <div class="celular__tela" data-tema="salao">
-          <div class="mini__topo"><span class="mini__marca"></span><span class="mini__botao"></span></div>
+          <div class="mini__topo"><span class="mini__marca" data-campo="marca">Studio Lume</span><span class="mini__botao">WhatsApp</span></div>
           <div class="mini__hero">
             <p class="mini__titulo" data-campo="mini">Seu cabelo do jeito que você imaginou.</p>
-            <span class="mini__cta"></span>
+            <span class="mini__cta" data-campo="cta">Agendar horário</span>
           </div>
-          <div class="mini__faixa"><span></span><span></span><span></span></div>
           <div class="mini__ferramenta">
             <p data-campo="ferramenta">Prévia da cor</p>
-            <div class="mini__bolinhas"><span></span><span></span><span></span><span></span></div>
+            <div class="mini__opcoes" data-campo="opcoes"><span>Mel</span><span>Acaju</span><span>Preto</span></div>
           </div>
-          <div class="mini__linhas"><span></span><span></span><span></span></div>
+          <ul class="mini__linhas" data-campo="linhas"><li>Corte <span>50 min</span></li><li>Escova <span>40 min</span></li><li>Coloração <span>2 h</span></li></ul>
         </div>
       </div>
     </section>
@@ -153,7 +155,7 @@
           <p class="etiqueta">Cliente real, site no ar</p>
           <h3>AEVO Gestão: site de gestão financeira</h3>
           <p>Site da empresa de gestão financeira, consultoria e mentoria da Josiane, no domínio dela. Apresenta as soluções, os clientes e um diagnóstico inicial que leva a conversa direto pro WhatsApp.</p>
-          <a class="link" href="https://aevogestao.com.br/" target="_blank" rel="noopener">Ver site</a>
+          <a class="link" href="https://aevogestao.com.br/" target="_blank" rel="noopener">Ver site da AEVO</a>
         </div>
       </article>
 
@@ -165,19 +167,7 @@
           <p class="etiqueta">Cliente real, site no ar</p>
           <h3>Baruch Comercial: pedido por caixa no WhatsApp</h3>
           <p>Site de revenda de adesivos, selantes e espumas Autofix para vidraçarias, oficinas e obras. O cliente monta o pedido por caixa, escolhe a cor e a cidade, e a mensagem chega pronta no WhatsApp da loja.</p>
-          <a class="link" href="https://baruch-comercial.pages.dev/" target="_blank" rel="noopener">Ver site</a>
-        </div>
-      </article>
-
-      <article class="projeto">
-        <a class="projeto__capa" href="demos/oficina/" tabindex="-1" aria-hidden="true">
-          <img src="img/oficina.jpg" alt="" width="1200" height="750" loading="lazy">
-        </a>
-        <div class="projeto__corpo">
-          <p class="etiqueta etiqueta--demo">Projeto demonstrativo</p>
-          <h3>Landing page para oficina mecânica</h3>
-          <p>A lanterna do mecânico passa pela foto do motor e marca cada peça conferida. Tem um painel com as luzes de alerta do carro: o cliente toca na que acendeu, vê se dá pra rodar e já chama no WhatsApp.</p>
-          <a class="link" href="demos/oficina/">Ver página</a>
+          <a class="link" href="https://baruch-comercial.pages.dev/" target="_blank" rel="noopener">Ver site da Baruch</a>
         </div>
       </article>
 
@@ -214,26 +204,38 @@
       </article>
 
       <article class="projeto">
-        <a class="projeto__capa" href="demos/nutricionista/" tabindex="-1" aria-hidden="true">
-          <img src="img/nutricionista.jpg" alt="" loading="lazy">
+        <a class="projeto__capa" href="demos/oficina/" tabindex="-1" aria-hidden="true">
+          <img src="img/oficina.jpg" alt="" width="1200" height="750" loading="lazy">
         </a>
         <div class="projeto__corpo">
           <p class="etiqueta etiqueta--demo">Projeto demonstrativo</p>
-          <h3>Landing page para profissional autônomo</h3>
-          <p>Página para uma nutricionista: apresentação, serviços, depoimentos e agendamento direto pelo WhatsApp.</p>
-          <a class="link" href="demos/nutricionista/">Ver página</a>
+          <h3>Landing page para oficina mecânica</h3>
+          <p>A lanterna do mecânico passa pela foto do motor e marca cada peça conferida. Tem um painel com as luzes de alerta do carro: o cliente toca na que acendeu, vê se dá pra rodar e já chama no WhatsApp.</p>
+          <a class="link" href="demos/oficina/">Testar o painel da oficina</a>
         </div>
       </article>
 
       <article class="projeto">
         <a class="projeto__capa" href="demos/confeitaria/" tabindex="-1" aria-hidden="true">
-          <img src="img/confeitaria.jpg" alt="" loading="lazy">
+          <img src="img/confeitaria.jpg" alt="" width="1200" height="750" loading="lazy">
         </a>
         <div class="projeto__corpo">
           <p class="etiqueta etiqueta--demo">Projeto demonstrativo</p>
           <h3>Site institucional para negócio local</h3>
-          <p>Site de uma confeitaria com várias páginas: início, cardápio com preços e contato com horário, endereço e encomenda pelo WhatsApp.</p>
-          <a class="link" href="demos/confeitaria/">Ver site</a>
+          <p>Site de uma confeitaria com três páginas. O cliente monta o bolo camada por camada, vê o preço mudar e manda o pedido pronto pelo WhatsApp.</p>
+          <a class="link" href="demos/confeitaria/#monte">Montar um bolo</a>
+        </div>
+      </article>
+
+      <article class="projeto">
+        <a class="projeto__capa" href="demos/nutricionista/" tabindex="-1" aria-hidden="true">
+          <img src="img/nutricionista.jpg" alt="" width="1200" height="750" loading="lazy">
+        </a>
+        <div class="projeto__corpo">
+          <p class="etiqueta etiqueta--demo">Projeto demonstrativo</p>
+          <h3>Landing page para profissional autônomo</h3>
+          <p>Página para uma nutricionista: a pessoa responde três perguntas, o prato vai sendo servido na tela e as respostas chegam prontas no WhatsApp.</p>
+          <a class="link" href="demos/nutricionista/">Montar o prato</a>
         </div>
       </article>
     </section>
@@ -263,11 +265,11 @@
     </section>
 
     <section class="chamada" aria-labelledby="chamada-titulo">
-      <img class="chamada__foto" src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=1920&q=70&auto=format" alt="" loading="lazy">
+      <img class="chamada__foto" src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=1920&q=70&auto=format" alt="" width="1920" height="1280" loading="lazy">
       <div class="chamada__conteudo">
         <h2 id="chamada-titulo">Vamos tirar sua ideia do papel?</h2>
         <p>Me conta o que você precisa. A conversa é sem compromisso.</p>
-        <a class="botao" data-whats="Olá Nickolas, quero conversar sobre um projeto" href="https://wa.me/5511910465371">Fale comigo no WhatsApp</a>
+        <a class="botao" data-whats="Olá Nickolas, quero conversar sobre um projeto" href="https://wa.me/5511910465371">Conversar no WhatsApp</a>
       </div>
     </section>
   </main>
